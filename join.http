@@ -1,0 +1,9 @@
+POST http://172.20.64.1/api/calls/join
+Content-Type: application/json
+
+{
+  "threadId": "<your-thread-id>",
+  "messageId": "<your-message-id>",
+  "userId": "<your-user-id>",
+  "userDisplayName": "<your-user-display-name>"
+}
