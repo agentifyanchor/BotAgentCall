@@ -1,4 +1,4 @@
-POST http://172.20.64.1/api/calls/join
+POST https://qktv65n6-4500.use.devtunnels.ms/api/calls/join
 Content-Type: application/json
 
 {
@@ -7,3 +7,15 @@ Content-Type: application/json
   "userId": "<your-user-id>",
   "userDisplayName": "<your-user-display-name>"
 }
+
+###
+
+POST http://localhost:4500/api/calls/join
+Content-Type: application/json
+
+{
+  
+
+}
+
+
